@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Braian 👋
 
-<!--
-**braian-data/braian-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação no Rio de Janeiro, focado em desenvolvimento back-end com Python.
+Estou construindo projetos de portfólio para praticar APIs REST, bancos de dados e boas práticas de código.
+Busco uma oportunidade de **estágio em TI / back-end**.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · FastAPI · PostgreSQL · SQLAlchemy · Docker · Git
+
+## Projetos em destaque
+
+- [**sistema-pedidos**](https://github.com/braian-data/sistema-pedidos): API REST para gestão de pedidos e estoque, com Python, FastAPI, PostgreSQL e Docker.
+- [**sistema-anotacoes**](https://github.com/braian-data/sistema-anotacoes): aplicação de anotações em Python, para praticar autenticação e relacionamentos entre dados.
+
+## Contato
+
+b.mesquita.data@gmail.com
